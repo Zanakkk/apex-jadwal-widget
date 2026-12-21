@@ -1,0 +1,34 @@
+name: Ambil jadwal ApexRecord
+
+on:
+  schedule:
+    - cron: '7 * * * *' # tiap jam (GitHub bisa telat beberapa menit)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jadwal
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ambil jadwal minggu ini
+        env:
+          APEX_EMAIL: ${{ secrets.APEX_EMAIL }}
+          APEX_PASSWORD: ${{ secrets.APEX_PASSWORD }}
+        run: node scripts/fetch-jadwal.mjs
+      - name: Simpan bila berubah
+        run: |
+          git config user.name "jadwal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jadwal.json
+          git diff --cached --quiet || (git commit -m "Perbarui jadwal" && git push)
