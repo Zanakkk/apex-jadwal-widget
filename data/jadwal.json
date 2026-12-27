@@ -1,90 +1,24 @@
 {
-  "at": "2026-12-24T11:24:06.802Z",
-  "weekStart": "2026-12-21",
-  "total": 9,
+  "at": "2026-12-27T20:36:31.597Z",
+  "weekStart": "2026-12-28",
+  "total": 3,
   "days": [
     {
-      "date": "2026-12-21",
-      "pending": 1,
-      "confirmed": 0,
-      "done": 1,
-      "items": [
-        {
-          "time": "10:14",
-          "status": "done",
-          "doctor": "Muhammad Daffa Safra"
-        },
-        {
-          "time": "18:44",
-          "status": "pending",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-28",
       "pending": 0,
       "confirmed": 0,
-      "done": 2,
-      "items": [
-        {
-          "time": "14:41",
-          "status": "done",
-          "doctor": "Muhammad Daffa Safra"
-        },
-        {
-          "time": "18:27",
-          "status": "done",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "pending": 1,
-      "confirmed": 0,
       "done": 0,
-      "items": [
-        {
-          "time": "19:00",
-          "status": "pending",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
+      "items": []
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "pending": 0,
       "confirmed": 0,
-      "done": 2,
-      "items": [
-        {
-          "time": "10:49",
-          "status": "done",
-          "doctor": "Muhammad Daffa Safra"
-        },
-        {
-          "time": "14:10",
-          "status": "done",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "pending": 1,
-      "confirmed": 0,
       "done": 0,
-      "items": [
-        {
-          "time": "12:00",
-          "status": "pending",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
+      "items": []
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-30",
       "pending": 1,
       "confirmed": 0,
       "done": 0,
@@ -97,7 +31,40 @@
       ]
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
+      "pending": 1,
+      "confirmed": 0,
+      "done": 0,
+      "items": [
+        {
+          "time": "",
+          "status": "pending",
+          "doctor": "Muhammad Daffa Safra"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "pending": 1,
+      "confirmed": 0,
+      "done": 0,
+      "items": [
+        {
+          "time": "19:30",
+          "status": "pending",
+          "doctor": "Muhammad Daffa Safra"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "pending": 0,
+      "confirmed": 0,
+      "done": 0,
+      "items": []
+    },
+    {
+      "date": "2027-01-03",
       "pending": 0,
       "confirmed": 0,
       "done": 0,
