@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T20:36:31.597Z",
+  "at": "2026-12-30T07:50:38.869Z",
   "weekStart": "2026-12-28",
   "total": 3,
   "days": [
@@ -19,13 +19,13 @@
     },
     {
       "date": "2026-12-30",
-      "pending": 1,
+      "pending": 0,
       "confirmed": 0,
-      "done": 0,
+      "done": 1,
       "items": [
         {
           "time": "",
-          "status": "pending",
+          "status": "done",
           "doctor": "Muhammad Daffa Safra"
         }
       ]
