@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T07:50:38.869Z",
+  "at": "2026-12-30T15:59:44.397Z",
   "weekStart": "2026-12-28",
   "total": 3,
   "days": [
@@ -19,10 +19,15 @@
     },
     {
       "date": "2026-12-30",
-      "pending": 0,
+      "pending": 1,
       "confirmed": 0,
       "done": 1,
       "items": [
+        {
+          "time": "18:00",
+          "status": "pending",
+          "doctor": "Muhammad Daffa Safra"
+        },
         {
           "time": "",
           "status": "done",
@@ -32,16 +37,10 @@
     },
     {
       "date": "2026-12-31",
-      "pending": 1,
+      "pending": 0,
       "confirmed": 0,
       "done": 0,
-      "items": [
-        {
-          "time": "",
-          "status": "pending",
-          "doctor": "Muhammad Daffa Safra"
-        }
-      ]
+      "items": []
     },
     {
       "date": "2027-01-01",
